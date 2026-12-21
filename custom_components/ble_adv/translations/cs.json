@@ -1,0 +1,566 @@
+{
+  "title": "美的照明蓝牙版",
+  "config": {
+    "step": {
+      "user": {
+        "description": "Před začátkem se ujistěte, že se nacházíte ve stejné místnosti jako zařízení, které chcete ovládat!",
+        "menu_options": {
+          "wait_config": "Duplikovat konfiguraci ze spárované mobilní aplikace (doporučené)",
+          "pair": "Párování",
+          "tools": "Nástroje a pomocníci"
+        }
+      },
+      "no_adapters": {
+        "description": "Nebylo nalezeno žádné Bluetooth zařízení podporující BLE reklamy.\nProsím, zkontrolujte [Průvodce řešením problémů - Krok 1.2]({url}).",
+        "menu_options": {
+          "abort_no_adapters": "Přerušit",
+          "open_issue": "Otevřít problém"
+        }
+      },
+      "tools": {
+        "title": "Nástroje a pomocníci",
+        "description": "Sekce nástrojů",
+        "menu_options": {
+          "diag": "Diagnostický výpis",
+          "manual": "Ruční vstup (expert)",
+          "inject": "Vložit Raw data",
+          "listen_raw": "Poslouchat BLE reklamu",
+          "decode_raw": "Dekódovat Raw BLE reklamu"
+        }
+      },
+      "diag": {
+        "title": "Diagnostický výpis"
+      },
+      "listen_raw": {
+        "title": "Poslouchat BLE reklamu"
+      },
+      "listen_raw_res": {
+        "title": "Poslouchat BLE reklamu",
+        "description": "Přijaté BLE reklamy:\n{advs}",
+        "menu_options": {
+          "listen_raw": "Zkusit znovu",
+          "tools": "Zpět na nástroje"
+        }
+      },
+      "inject": {
+        "title": "Ruční vložení",
+        "description": "Pro zkušené uživatele: vložte raw data",
+        "data": {
+          "adapter_id": "BLE ADV adaptér",
+          "raw": "Raw data",
+          "interval": "Interval",
+          "repeat": "Opakování"
+        }
+      },
+      "inject_res": {
+        "title": "Výsledek vložení",
+        "description": "Vložení dokončeno.",
+        "menu_options": {
+          "inject": "Vložit nová Raw data",
+          "tools": "Zpět na nástroje"
+        }
+      },
+      "decode_raw": {
+        "title": "Dekódování Raw BLE reklamy",
+        "data": {
+          "raw": "Raw data"
+        }
+      },
+      "decode_raw_res": {
+        "title": "Výsledek dekódování Raw BLE reklamy",
+        "description": "{conf}",
+        "menu_options": {
+          "decode_raw": "Dekódovat nová Raw data",
+          "tools": "Zpět na nástroje"
+        }
+      },
+      "manual": {
+        "title": "Ruční vstup",
+        "description": "Pro zkušené uživatele, např. při přechodu z ESPHome",
+        "data": {
+          "name": "Název zařízení",
+          "codec_id": "Kodek",
+          "adapter_id": "BLE ADV adaptér",
+          "forced_id": "Vynucené ID",
+          "index": "Index"
+        }
+      },
+      "wait_config": {
+        "title": "Poslouchání konfigurace ze spárované aplikace v telefonu."
+      },
+      "no_config": {
+        "description": "Do 60 sekund nebyla zachycena žádná konfigurace",
+        "menu_options": {
+          "wait_config": "Zkusit znovu",
+          "abort_config": "Přerušit",
+          "open_issue": "Otevřít problém"
+        }
+      },
+      "test_light": {
+        "title": "Test konfigurace"
+      },
+      "test_fan": {
+        "title": "Test konfigurace"
+      },
+      "pair": {
+        "title": "Párování",
+        "description": "Vyberte příslušný Bluetooth adaptér a aplikaci z telefonu ze seznamů níže, odpojte napájení zařízení, znovu ho připojte a stiskněte tlačítko **Odeslat** do 5 sekund (tím se odešlou párovací příkazy)",
+        "data": {
+          "adapter_id": "BLE ADV adaptér",
+          "phone_app": "Aplikace v telefonu"
+        }
+      },
+      "wait_pair": {
+        "title": "Párování"
+      },
+      "confirm_pair": {
+        "description": "Bylo párování úspešné? Obvykle to signalizuje zablikání světla, ale závisí to na typu světla...",
+        "menu_options": {
+          "pair": "Párování selhalo, zkusit znovu",
+          "confirm_no_abort": "Párování selhalo, přerušit",
+          "blink": "Párování OK, otestovat konfigurace"
+        }
+      },
+      "choose_adapter": {
+        "title": "Výběr adaptéru",
+        "description": "Zachyceno bylo více Bluetooth adaptérů, vyberte ten nejbližší k zařízení",
+        "data": {
+          "adapter_id": "BLE ADV adaptér"
+        }
+      },
+      "confirm_light": {
+        "title": "Ověření",
+        "description": "Testování konfigurace {nb}/{tot}:\n\n    Kodek: {codec}\n    ID: {id}\n    Index: {index}\n\nZablikalo světlo?",
+        "menu_options": {
+          "confirm_yes": "Ano!",
+          "confirm_no_another": "Ne, zkusit jinou.",
+          "confirm_no_abort": "Ne, přerušit.",
+          "open_issue": "Ne, nahlásit problém",
+          "confirm_retry_last": "Zkusit stejnou.",
+          "confirm_retry_all": "Začít od začátku.",
+          "confirm_test_fan": "Zařízení bez světla, test s ventilátorem."
+        }
+      },
+      "confirm_fan": {
+        "title": "Ověření",
+        "description": "Testování konfigurace {nb}/{tot}:\n\n    Kodek: {codec}\n    ID: {id}\n    Index: {index}\n\nRozběhl se / zastavil se ventilátor?",
+        "menu_options": {
+          "confirm_yes": "Ano!",
+          "confirm_no_another": "Ne, zkusit jinou.",
+          "confirm_no_abort": "Ne, přerušit.",
+          "open_issue": "Ne, nahlásit problém",
+          "confirm_retry_last": "Zkusit stejnou.",
+          "confirm_retry_all": "Začít od začátku."
+        }
+      },
+      "open_issue": {
+        "title": "Otevřít problém",
+        "description": "1. Stažete diagnostický výpis kliknutím na tlačítko níže\n2. Otevřete [problém s konfiguračním tokem]({url}) a přiložte k němu výpis.",
+        "menu_options": {
+          "diag": "Stažení diagnostického výpisu"
+        }
+      },
+      "configure": {
+        "title": "Konfigurace",
+        "description": "Konfigurace zařízení, fyzického ovladače a technických parametrů.\nTyto parametry je možné později změnit přes možnost 'Rekonfigurovat'.",
+        "menu_options": {
+          "config_entities": "Konfigurovat světla / ventilátory",
+          "config_remotes": "Přidat další ovladač (fyzický ovladač, ..)",
+          "config_technical": "Technické parametry",
+          "finalize": "Dokončit"
+        }
+      },
+      "config_entities": {
+        "title": "Ovládaná zařízení",
+        "description": "Vyberte zařízení, která se mají vytvořit, a jejich vlastnosti",
+        "sections": {
+          "light_0": {
+            "name": "Hlavní světlo",
+            "data": {
+              "type": "Typ",
+              "min_brightness": "Minimální jas",
+              "refresh_on_start": "Vynutit obnovení barvy / jasu při zapnutí",
+              "reversed": "Prohodit studená / teplá",
+              "forced_cmds": "Příkazy vždy odeslány i když se nic nezměnilo",
+              "effects": "Režimy osvětlení"
+            }
+          },
+          "light_1": {
+            "name": "Druhé světlo",
+            "data": {
+              "type": "Typ",
+              "min_brightness": "Minimální jas",
+              "refresh_on_start": "Vynutit obnovení barvy / jasu při zapnutí",
+              "reversed": "Prohodit studená / teplá",
+              "forced_cmds": "Příkazy vždy odeslány i když se nic nezměnilo",
+              "effects": "Režimy osvětlení"
+            }
+          },
+          "light_2": {
+            "name": "Třetí světlo",
+            "data": {
+              "type": "Typ",
+              "min_brightness": "Minimální jas",
+              "refresh_on_start": "Vynutit obnovení barvy / jasu při zapnutí",
+              "reversed": "Prohodit studená / teplá",
+              "forced_cmds": "Příkazy vždy odeslány i když se nic nezměnilo",
+              "effects": "Režimy osvětlení"
+            }
+          },
+          "fan_0": {
+            "name": "Hlavní ventilátor",
+            "data": {
+              "type": "Typ",
+              "direction": "Podporuje změnu směru",
+              "oscillating": "Podporuje oscilaci",
+              "refresh_dir_on_start": "Vynutit obnovení směru při zapnutí",
+              "refresh_osc_on_start": "Vynutit obnovení oscilace při zapnutí",
+              "forced_cmds": "Příkazy vždy odeslány i když se nic nezměnilo",
+              "presets": "Režimy ventilátoru"
+            }
+          },
+          "fan_1": {
+            "name": "Druhý ventilátor",
+            "data": {
+              "type": "Typ",
+              "direction": "Podporuje změnu směru",
+              "oscillating": "Podporuje oscilaci",
+              "refresh_dir_on_start": "Vynutit obnovení směru při zapnutí",
+              "refresh_osc_on_start": "Vynutit obnovení oscilace při zapnutí",
+              "forced_cmds": "Příkazy vždy odeslány i když se nic nezměnilo",
+              "presets": "Režimy ventilátoru"
+            }
+          },
+          "fan_2": {
+            "name": "Třetí ventilátor",
+            "data": {
+              "type": "Typ",
+              "direction": "Podporuje změnu směru",
+              "oscillating": "Podporuje oscilaci",
+              "refresh_dir_on_start": "Vynutit obnovení směru při zapnutí",
+              "refresh_osc_on_start": "Vynutit obnovení oscilace při zapnutí",
+              "forced_cmds": "Příkazy vždy odeslány i když se nic nezměnilo",
+              "presets": "Režimy ventilátoru"
+            }
+          }
+        }
+      },
+      "config_remotes": {
+        "title": "Vyberte propojený ovladač",
+        "description": "Vyberte propojený ovladač",
+        "data": {
+          "remote": "Propojený ovladač"
+        }
+      },
+      "config_remote": {
+        "title": "Konfigurovat propojený ovladač",
+        "description": "Připojený ovladač:\n\n    Název: {name}\n\n    Kodek: {codec}\n    ID: {id}\n    Index: {index}",
+        "menu_options": {
+          "config_remote_delete": "Odstranit připojený ovladač",
+          "config_remote_update": "Upravit možnosti ovladače",
+          "configure": "Zpět"
+        }
+      },
+      "wait_config_remote": {
+        "title": "Nastavit nový připojený ovladač"
+      },
+      "config_remote_update": {
+        "title": "Nastavení možností připojeného ovladače",
+        "description": "Připojený ovladač:\n\n    Kodek: {codec}\n    ID: {id}\n    Index: {index}",
+        "data": {
+          "name": "Název",
+          "paired": "Ovládá zařízení",
+          "tr_set": "Sada překladu"
+        }
+      },
+      "config_technical": {
+        "title": "Konfigurace technických možností",
+        "description": "Každý příkaz se odešle do vybraných adaptérů 'Opakování' s daným 'Intervalem' (ms) a s minimálním časovým odstupem mezi dvěma příkazy ('Minimální trvání').\n\nUpravujte jen pokud víte, co děláte!\n\nPoužití více adaptérů se DŮRAZNĚ NEDOPORUČUJE, nebude poskytována žádná podpora.",
+        "data": {
+          "tr_set": "Sada překladu",
+          "adapter_ids": "BLE ADV adaptér(y)",
+          "interval": "Interval",
+          "repeats": "Opakování",
+          "duration": "Minimální trvání"
+        }
+      },
+      "finalize": {
+        "title": "Pojmenování zařízení",
+        "description": "Toto je poslední krok!",
+        "data": {
+          "name": "Název zařízení"
+        }
+      }
+    },
+    "progress": {
+      "listen_raw": "Poslouchání BLE reklamy\n{advs}",
+      "wait_pair": "Probíhá párování...",
+      "wait_config": "Stiskněte libovolné tlačítko (ideálně Párovat) v aplikaci ovládající zařízení do {max_seconds} sekund.",
+      "agg_config": "Shromažďování konfiguračních údajů.",
+      "test_light": "Blikání světla pomocí konfigurace {nb}/{tot}:\n\n    Kodek: {codec}\n    ID: {id}\n    Index: {index}",
+      "test_fan": "Spuštění / zastavení ventilátoru pomocí konfigurace {nb}/{tot}:\n\n    Kodek: {codec}\n    ID: {id}\n    Index: {index}",
+      "wait_config_remote": "Stiskněte libovolné tlačítko (ideálně Párovat) na ovladači do {max_seconds} sekund."
+    },
+    "abort": {
+      "no_adapters": "Nebylo nalezeno žádné Bluetooth zařízení. Přerušuji.",
+      "no_config": "Nebyla zjištěna ani úspěšně otestována žádná konfigurace.",
+      "not_implemented": "Zatím neimplementováno",
+      "reconfigure_successful": "Rekonfigurace byla úspěšná!",
+      "already_configured": "Zařízení se stejným (kodek / ID / index) je už nakonfigurováno.\nVíce informací v Průvodci řešením problémů - Krok 3.3"
+    },
+    "error": {
+      "missing_entity": "Je potřeba nakonfigurovat aspoň jeden ventilátor nebo světlo.",
+      "missing_adapter": "Je potřeba vybrat aspoň jeden adaptér."
+    }
+  },
+  "selector": {
+    "light": {
+      "options": {
+        "cww": "Studená / Teplá bílá",
+        "onoff": "Jen zapnout / vypnout",
+        "rgb": "RGB",
+        "none": "Žádné"
+      }
+    },
+    "fan": {
+      "options": {
+        "3speed": "Ventilátor se 3 úrovněmi",
+        "4speed": "Ventilátor s 4 úrovněmi",
+        "6speed": "Ventilátor s 6 úrovněmi",
+        "8speed": "Ventilátor s 8 úrovněmi",
+        "100speed": "Ventilátor s 100 úrovněmi",
+        "none": "Žádné"
+      }
+    },
+    "remote": {
+      "options": {
+        "new": "Nový propojený ovladač"
+      }
+    },
+    "forced_cmds": {
+      "options": {
+        "turn_on": "Zapnout",
+        "turn_off": "Vypnout"
+      }
+    },
+    "effects": {
+      "options": {
+        "nm": "Noční režim",
+        "rgb": "RGB cyklus",
+        "rgbk": "RGBK cyklus"
+      }
+    },
+    "presets": {
+      "options": {
+        "breeze": "Přírodní vítr",
+        "sleep": "Režim spánku"
+      }
+    },
+    "tr_set": {
+      "options": {
+        "default": "Výchozí",
+        "rev_on_off": "Obrátit ZAP/VYP",
+        "fl": "Blikání",
+        "no_nm": "Bez nočního režimu",
+        "nm_as_effect": "Noční režim jako efekt",
+        "nm_as_second_light": "Noční režim jako druhé světlo",
+        "br_after_ct": "Znovu odeslat jas po teplotě barvy"
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "bath_blow": {
+        "name": "Ofukovač"
+      },
+      "bath_vent": {
+        "name": "Větrání"
+      },
+      "bath_heater": {
+        "name": "Topení"
+      },
+      "bath_anion": {
+        "name": "Ionizér"
+      },
+      "bath_swing": {
+        "name": "Kývání"
+      },
+      "bath_nightlight": {
+        "name": "Noční světlo"
+      },
+      "bath_dry": {
+        "name": "Sušení"
+      },
+      "bath_bath": {
+        "name": "Koupel"
+      }
+    },
+    "fan": {
+      "fan_0": {
+        "name": "Hlavní ventilátor",
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "breeze": "Přírodní vítr",
+              "sleep": "Režim spánku"
+            }
+          }
+        }
+      },
+      "fan_1": {
+        "name": "Druhý ventilátor",
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "breeze": "Přírodní vítr",
+              "sleep": "Režim spánku"
+            }
+          }
+        }
+      },
+      "fan_2": {
+        "name": "Třetí ventilátor",
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "breeze": "Přírodní vítr",
+              "sleep": "Režim spánku"
+            }
+          }
+        }
+      }
+    },
+    "light": {
+      "light_0": {
+        "name": "Hlavní světlo",
+        "state_attributes": {
+          "effect": {
+            "state": {
+              "nm": "Noční režim",
+              "rgb": "RGB cyklus",
+              "rgbk": "RGBK cyklus"
+            }
+          }
+        }
+      },
+      "light_1": {
+        "name": "Druhé světlo",
+        "state_attributes": {
+          "effect": {
+            "state": {
+              "nm": "Noční režim",
+              "rgb": "RGB cyklus",
+              "rgbk": "RGBK cyklus"
+            }
+          }
+        }
+      },
+      "light_2": {
+        "name": "Třetí světlo",
+        "state_attributes": {
+          "effect": {
+            "state": {
+              "nm": "Noční režim",
+              "rgb": "RGB cyklus",
+              "rgbk": "RGBK cyklus"
+            }
+          }
+        }
+      },
+      "bath_light": {
+        "name": "Light"
+      }
+    },
+    "binary_sensor": {
+      "online": {
+        "name": "Connection Status"
+      },
+      "bath_vent": {
+        "name": "Větrání (state)"
+      },
+      "bath_blow": {
+        "name": "Ofukovač (state)"
+      },
+      "bath_light": {
+        "name": "Světlo (stav)"
+      },
+      "bath_heater": {
+        "name": "Topení (stav)"
+      },
+      "bath_nightlight": {
+        "name": "Noční světlo (stav)"
+      },
+      "bath_dry": {
+        "name": "Sušení (stav)"
+      },
+      "bath_anion": {
+        "name": "Ionizér (stav)"
+      },
+      "bath_swing": {
+        "name": "Kývání (stav)"
+      },
+      "bath_bath": {
+        "name": "Koupel (stav)"
+      }
+    },
+    "sensor": {
+      "bath_temperature": {
+        "name": "Teplota"
+      },
+      "bath_fan_level": {
+        "name": "Rychlost větrání"
+      },
+      "bath_vent_level": {
+        "name": "Rychlost odsávání"
+      }
+    },
+    "button": {
+      "bath_level_up": {
+        "name": "Zvýšit úroveň"
+      },
+      "bath_level_down": {
+        "name": "Snížit úroveň"
+      }
+    }
+  },
+  "services": {
+    "inject_raw": {
+      "name": "Vložit Raw BLE reklamu",
+      "description": "Vložit Raw BLE reklamu v binárním hex formátu.",
+      "fields": {
+        "adapter_id": {
+          "name": "ID adaptéru",
+          "description": "Název použitého adaptéru."
+        },
+        "raw": {
+          "name": "Raw BLE reklama",
+          "description": "Raw BLE reklama, která se má odeslat."
+        },
+        "interval": {
+          "name": "Interval",
+          "description": "Interval mezi dvěma reklamami v milisekundách."
+        },
+        "repeat": {
+          "name": "Opakování",
+          "description": "Reklama se odešle počet opakování."
+        },
+        "device_queue": {
+          "name": "Název fronty zařízení",
+          "description": "Cílový název fronty zařízení, který neodpovídá žádnému ID: používá se k rozlišení reklam mezi různými zařízeními a správné zpracování fronty."
+        },
+        "duration": {
+          "name": "Minimální trvání",
+          "description": "Minimální čas, po kterém lze znovu odeslat reklamu přes stejný adaptér/zařízení (v ms)."
+        }
+      }
+    }
+  },
+  "device_automation": {
+    "trigger_type": {
+      "any_entity_state": "Stav jedné entity se změnil"
+    },
+    "action_type": {
+      "enc_cmd": "Odeslat příkaz"
+    }
+  }
+}

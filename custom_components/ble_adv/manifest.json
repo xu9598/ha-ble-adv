@@ -1,0 +1,16 @@
+{
+  "domain": "ble_adv",
+  "name": "美的照明蓝牙版",
+  "codeowners": [
+    "@NicoIIT"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/NicoIIT/ha-ble-adv",
+  "integration_type": "device",
+  "iot_class": "assumed_state",
+  "issue_tracker": "https://github.com/NicoIIT/ha-ble-adv/issues",
+  "requirements": [
+    "btsocket"
+  ],
+  "version": "1.0.12"
+}
