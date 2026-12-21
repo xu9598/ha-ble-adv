@@ -1,6 +1,6 @@
 # ha-ble-adv-midea
 
-基于 [NicoIIT/ha-ble-adv](https://github.com/NicoIIT/ha-ble-adv) 修改的美的浴霸（暖浴舱）蓝牙广播直控 Home Assistant 集成。
+基于 [NicoIIT/ha-ble-adv](https://github.com/NicoIIT/ha-ble-adv) 修改的浴霸（暖浴舱）蓝牙广播直控 Home Assistant 集成。
 
 当前归档版本：**v1.0.12**
 
